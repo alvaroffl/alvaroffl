@@ -1,8 +1,10 @@
-# Olá! Eu sou Álvaro 👋
+# Olá! Eu sou Álvaro Lisboa 👋
 
 **Estudo Engenharia de Software e desenvolvo aplicações web completas, da interface ao banco de dados.**
 
 Gosto de levar um projeto do começo ao fim: entender o que o negócio precisa, desenhar a experiência, construir, testar e colocar no ar.
+
+[![LinkedIn de Álvaro Lisboa](https://img.shields.io/badge/LinkedIn-%C3%81lvaro_Lisboa-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/%C3%A1lvaro-lisboa-777398385)
 
 ## 🎯 Objetivos
 
